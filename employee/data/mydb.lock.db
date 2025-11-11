@@ -1,0 +1,6 @@
+#FileLock
+#Tue Nov 11 21:35:40 IST 2025
+hostName=PDC5-L-128FXKQ.dir.svc.accenture.com
+id=19a73aa64e820d400c3faab4fc8082feac9c7f87b4f
+method=file
+server=192.168.1.37\:9092
